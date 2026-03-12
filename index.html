@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fera Febrianti</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:monospace;
+}
+
+body{
+background:#0b0f1a;
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 40px;
+background:#111827;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+/* BANNER */
+
+.banner{
+height:220px;
+background:linear-gradient(135deg,#1f2937,#111827);
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:22px;
+color:#9ca3af;
+}
+
+/* PROFILE */
+
+.profile{
+text-align:center;
+margin-top:-70px;
+}
+
+.avatar{
+width:150px;
+height:150px;
+border-radius:50%;
+border:5px solid #0b0f1a;
+object-fit:cover;
+box-shadow:0 0 25px #1da1f2;
+}
+
+.name{
+font-size:34px;
+margin-top:15px;
+}
+
+.check{
+color:#1da1f2;
+font-size:24px;
+}
+
+.job{
+color:#9ca3af;
+}
+
+/* TERMINAL */
+
+.terminal{
+background:black;
+border:1px solid #1da1f2;
+padding:20px;
+margin:40px auto;
+width:80%;
+max-width:700px;
+border-radius:8px;
+color:#00ff9c;
+}
+
+/* SECTION */
+
+section{
+max-width:900px;
+margin:auto;
+padding:70px 20px;
+}
+
+.card{
+background:#111827;
+padding:25px;
+border-radius:12px;
+margin-top:20px;
+}
+
+/* PROJECT GRID */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.project{
+background:#1f2937;
+padding:20px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.project:hover{
+transform:scale(1.05);
+}
+
+footer{
+text-align:center;
+padding:40px;
+color:#9ca3af;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div>FeraDev</div>
+
+<div>
+<a href="#about">About</a>
+<a href="#labs">Labs</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+<div class="banner">
+Developer Portfolio
+</div>
+
+<div class="profile">
+
+<img src="fera.jpg" class="avatar">
+
+<div class="name">
+Fera Febrianti <span class="check">✔</span>
+</div>
+
+<div class="job">
+Full Stack Developer
+</div>
+
+</div>
+
+<div class="terminal">
+> initializing portfolio... <br>
+> welcome to Fera Febrianti developer site <br>
+> loading projects...
+</div>
+
+<section id="about">
+
+<h2>About</h2>
+
+<div class="card">
+Hello, I am Fera Febrianti. I enjoy building modern websites,
+apps, and experimenting with new technology.
+</div>
+
+</section>
+
+<section id="labs">
+
+<h2>Labs</h2>
+
+<div class="card">
+This section contains experiments, prototypes,
+and coding projects I build while learning.
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>Portfolio Website</h3>
+<p>Personal developer portfolio</p>
+</div>
+
+<div class="project">
+<h3>Web Dashboard</h3>
+<p>Modern dashboard system</p>
+</div>
+
+<div class="project">
+<h3>Automation Tools</h3>
+<p>AI automation project</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="card">
+Email : fera@email.com <br>
+Instagram : @fera
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Fera Febrianti
+
+</footer>
+
+</body>
+</html>
